@@ -1,0 +1,19 @@
+{
+    "Race type": "Time trial",
+    "Environment simulation": "A to Z Speedway - Counterclockwise",
+    "Sensor(s)": "Camera",
+    "Action space type": "Continuous",
+    "Speed": "[0.8:3.2] m/s",
+    "Steering angle": "[-22:22]˚",
+    "Reinforcement learning algorithm": "PPO",
+    "Hyperparameter": {
+        "Gradient descent batch size": 64,
+        "Entropy": 0.01,
+        "Discount factor": 0.999,
+        "Loss type": "Huber",
+        "Learning rate": 0.0003,
+        "Number of experience episodes": 20,
+        "Number of epochs": 4,
+        "Learning Time": "00:30:00/00:30:00"
+    }
+}
