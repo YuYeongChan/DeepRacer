@@ -6,9 +6,9 @@
 - 결과: 3등 동상
 
 ## 📷 결과 캡처
-![Result Screenshot](deeprace_result.png)
+![Result Screenshot](offline-finals/deeprace_result.png)
 
 ## 🎥 결과 영상
-[![Result Video](deeprace_result.png)](https://www.youtube.com/watch?v=nh6byppj_gU)
+[![Result Video](offine-finals/deeprace_result.png)](https://www.youtube.com/watch?v=nh6byppj_gU)
 
 👉 썸네일 이미지를 클릭하면 유튜브 영상으로 이동합니다.
